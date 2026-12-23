@@ -1,0 +1,28 @@
+{
+  "target_col": "machine_failure",
+  "numeric_features": [
+    "noise_level",
+    "heart_signal_accuracy",
+    "electrode_condition",
+    "battery_level",
+    "device_temperature_c",
+    "usage_hours",
+    "error_logs_count",
+    "maintenance_history_count"
+  ],
+  "categorical_features": [
+    "electrode_type",
+    "environment"
+  ],
+  "categorical_values": {
+    "electrode_type": [
+      "Ag/AgCl",
+      "Dry",
+      "Gel"
+    ],
+    "environment": [
+      "indoor",
+      "outdoor"
+    ]
+  }
+}
